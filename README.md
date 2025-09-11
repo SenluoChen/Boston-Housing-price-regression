@@ -1,7 +1,6 @@
 # Prédiction du prix des maisons à Boston
+Ce projet présente un système de prédiction des prix des maisons à Boston utilisant la régression linéaire multivariée, qui modélise la relation entre le prix et plusieurs facteurs explicatifs, avec des coefficients estimés par la méthode des moindres carrés.
 
-Ce projet utilise un modèle de régression linéaire multivariée pour prédire les prix des maisons à Boston.  
-Il inclut un exemple de Notebook Jupyter ainsi qu’un script Python pour effectuer des prédictions.
 
 ## Structure du projet
 
